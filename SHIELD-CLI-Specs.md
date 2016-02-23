@@ -89,6 +89,7 @@ Timespec: hourly at :22
 $ shield show schedule hourly
 No schedules found matching `hourly`.
     ```
+
 #### Policies
 
 #### Targets
