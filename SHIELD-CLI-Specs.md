@@ -4,13 +4,13 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 
 #### Help
 
-- `shield -h`, `shield --help`, and `shield help` should return the usage dialog for shield, listing globally applicable flags, as well as all the valid subcommands with their descriptions.
-- `shield help <subcommand>` should return a description of the subcommand, along with usage + subcommand-specific flags
+- `shield -h`, `shield --help`, and `shield help` should return the usage dialog for shield, listing globally applicable flags, as well as all the valid subcommands with their descriptions. Should exit non-zero.
+- `shield help <subcommand>` should return a description of the subcommand, along with usage + subcommand-specific flags. Should exit non-zero
 
 #### Version
 
-- `shield -v` and `shield --version` should return the current version of the shield cli executable.
-- `shield -H <shield API> status` should report the name and current version of the targeted shield API.
+- `shield -v` and `shield --version` should return the current version of the shield cli executable. Should exit 0
+- `shield -H <shield API> status` should report the name and current version of the targeted shield API. Should exit 0
 
 #### Debugging
 
@@ -28,16 +28,16 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 #### Schedules
 
 - `shield list schedules` and `shield schedules`
-    - On success should print out a list of currently defined schedules. Should see text similar to:
+    - On success should exit 0, and print out a list of currently defined schedules to STDOUT. Should see text similar to:
     ```
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
     ```
-    - Upon failure to connect to shield, an error should be returned indicating the reason that the CLI could not connect
-    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information
+    - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
+    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
 - `shield show schedule`
-    - When multiple schedules are defined, should print out a list of currently defined schedules, for users to choose from. Users then select a schedule, and its details are retrieved and shown. Output should be similar to this:
+    - When multiple schedules are defined, should print out a list of currently defined schedules, for users to choose from. Users then select a schedule, and its details are retrieved and shown. Should exit 0, and print to STDOUT something similar to this:
     ```
 $ shield show schedule
 More than one backup schedule matched your search for '':
@@ -55,17 +55,17 @@ Name:     Daily Backups
 Summary:
 Timespec: daily 3am
     ```
-    - When one schedule is defined, should print out the details of the only defined schedule. Output should be similar to this:
+    - When one schedule is defined, should print out the details of the only defined schedule to STDOUT and exit 0. Output should be similar to this:
     ```
 $ shield show schedule
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
     ```
-    - Upon failure to connect to shield, an error should be returned indicating the reason that the CLI could not connect.
-    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information
+    - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
+    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
 - `shield show schedule <schedule_name>`
-     - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed:
+     - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed. All output should go to STDOUT, and command should exit 0:
     ```
 $ shield show schedule y
 More than one backup schedule matched your search for 'y':
@@ -83,8 +83,8 @@ Name:     hourly
 Summary:  RUns every hour
 Timespec: hourly at :22
     ```
-     - Upon failure to connect to shield when getting schedule details, an error should be returned indicating the reason that the CLI could not connect.
-     - If no schedules matched the request, the output should be a message similar to "No schedules found matching the name `<schedule_name>`.":
+     - Upon failure to connect to shield when getting schedule details, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero.
+     - If no schedules matched the request, the output to STDERR should be a message similar to "No schedules found matching the name `<schedule_name>`.". Command should exit 0.:
     ```
 $ shield show schedule hourly
 No schedules found matching `hourly`.
