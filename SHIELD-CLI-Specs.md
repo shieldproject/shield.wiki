@@ -29,11 +29,11 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 
 - `shield list schedules` and `shield schedules`
     - On success should print out a list of currently defined schedules. Should see text similar to:
-```
+    ```
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
-```
+    ```
     - Upon failure to connect to shield, an error should be returned indicating the reason that the CLI could not connect
     - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information
 - `shield show schedule`
