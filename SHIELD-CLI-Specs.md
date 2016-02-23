@@ -38,7 +38,7 @@ Daily Backups  my daily backups daily 3am
     - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information
 - `shield show schedule`
     - When multiple schedules are defined, should print out a list of currently defined schedules, for users to choose from. Users then select a schedule, and its details are retrieved and shown. Output should be similar to this:
-```
+    ```
 $ shield show schedule
 More than one backup schedule matched your search for '':
 
@@ -54,19 +54,19 @@ More than one backup schedule matched your search for '':
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-```
+    ```
     - When one schedule is defined, should print out the details of the only defined schedule. Output should be similar to this:
-```
+    ```
 $ shield show schedule
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-```
+    ```
     - Upon failure to connect to shield, an error should be returned indicating the reason that the CLI could not connect.
     - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information
 - `shield show schedule <schedule_name>`
      - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed:
-```
+    ```
 $ shield show schedule y
 More than one backup schedule matched your search for 'y':
 
@@ -82,13 +82,13 @@ More than one backup schedule matched your search for 'y':
 Name:     hourly
 Summary:  RUns every hour
 Timespec: hourly at :22
-```
+    ```
      - Upon failure to connect to shield when getting schedule details, an error should be returned indicating the reason that the CLI could not connect.
      - If no schedules matched the request, the output should be a message similar to "No schedules found matching the name `<schedule_name>`.":
-```
+    ```
 $ shield show schedule hourly
 No schedules found matching `hourly`.
-```
+    ```
 #### Policies
 
 #### Targets
