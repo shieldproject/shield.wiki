@@ -45,7 +45,7 @@ More than one backup schedule matched your search for '':
       Name           Summary          Frequency / Interval (UTC)
       ====           =======          ==========================
    1) Daily Backups                   daily 3am
-   2) hourly         RUns every hour  hourly at :22
+   2) hourly         Runs every hour  hourly at :22
 
 
   Which backup schedule do you want? [1-2] 1
@@ -73,18 +73,18 @@ More than one backup schedule matched your search for 'y':
       Name           Summary          Frequency / Interval (UTC)
       ====           =======          ==========================
    1) Daily Backups                   daily 3am
-   2) hourly         RUns every hour  hourly at :22
+   2) hourly         Runs every hour  hourly at :22
 
 
   Which backup schedule do you want? [1-2] 2
 
 
 Name:     hourly
-Summary:  RUns every hour
+Summary:  Runs every hour
 Timespec: hourly at :22
     ```
      - Upon failure to connect to shield when getting schedule details, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero.
-     - If no schedules matched the request, the output to STDERR should be a message similar to `No schedules found matching the name '<schedule_name>'.` Command should exit 0.:
+     - If no schedules matched the request, command should exit 0 and print to STDOUT something similar to:
     ```
 $ shield show schedule hourly
 No schedules found matching 'hourly'.
