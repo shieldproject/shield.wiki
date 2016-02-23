@@ -84,10 +84,10 @@ Summary:  RUns every hour
 Timespec: hourly at :22
     ```
      - Upon failure to connect to shield when getting schedule details, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero.
-     - If no schedules matched the request, the output to STDERR should be a message similar to "No schedules found matching the name `<schedule_name>`.". Command should exit 0.:
+     - If no schedules matched the request, the output to STDERR should be a message similar to `No schedules found matching the name '<schedule_name>'.` Command should exit 0.:
     ```
 $ shield show schedule hourly
-No schedules found matching `hourly`.
+No schedules found matching 'hourly'.
     ```
 
 #### Policies
