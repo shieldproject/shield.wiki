@@ -60,14 +60,11 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Summary</b></th><td>Prints list of schedules, prompts user to pick one, then prints related schedule details</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
 More than one backup schedule matched your search for '':
-
       Name           Summary          Frequency / Interval (UTC)
       ====           =======          ==========================
    1) Daily Backups                   daily 3am
    2) hourly         Runs every hour  hourly at :22
-
   Which backup schedule do you want? [1-2] 1
-
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
@@ -109,16 +106,11 @@ Timespec: daily 3am
 <tr><th><b>Summary</b></th><td>Prints list of matching schedules, prompts user for selection, shows schedule details about the chosen schedule</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule y
 More than one backup schedule matched your search for 'y':
-
       Name           Summary          Frequency / Interval (UTC)
       ====           =======          ==========================
    1) Daily Backups                   daily 3am
    2) hourly         Runs every hour  hourly at :22
-
-
   Which backup schedule do you want? [1-2] 2
-
-
 Name:     hourly
 Summary:  Runs every hour
 Timespec: hourly at :22
