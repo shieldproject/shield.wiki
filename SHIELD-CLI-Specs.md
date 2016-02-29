@@ -106,6 +106,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
+
 - `shield show schedule <schedule_name>`
      - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed. All output should go to STDOUT, and command should exit 0:
     ```
