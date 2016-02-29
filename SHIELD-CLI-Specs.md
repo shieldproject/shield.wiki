@@ -56,9 +56,10 @@ Daily Backups  my daily backups daily 3am
 </table>
 
 - `shield show schedule`
-    - When multiple schedules are defined, should print out a list of currently defined schedules, for users to choose from. Users then select a schedule, and its details are retrieved and shown. Should exit 0, and print to STDOUT something similar to this:
-    ```
-$ shield show schedule
+    - Multiple schedules defined in shielddb:
+<table>
+<tr><th><b>Summary</b></th><td>Prints list of schedules, prompts user to pick one, then prints related schedule details</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
 More than one backup schedule matched your search for '':
 
       Name           Summary          Frequency / Interval (UTC)
@@ -73,7 +74,11 @@ More than one backup schedule matched your search for '':
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-    ```
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
+
     - When one schedule is defined, should print out the details of the only defined schedule to STDOUT and exit 0. Output should be similar to this:
     ```
 $ shield show schedule
