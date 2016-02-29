@@ -26,14 +26,18 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 ## Sub-commands
 
 #### Schedules
-
-- `shield list schedules` and `shield schedules`
-    - On success should exit 0, and print out a list of currently defined schedules to STDOUT. Should see text similar to:
-    ```
+| Command | `shield list schedules` and `shield schedules` |
+| Description | Happy Path |
+| Summary |  Prints a list of defined schedules |
+| Example stdout | ```
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
-    ```
+    ```|
+| Example stderr | |
+| Return Code| 0 | 
+- `shield list schedules` and `shield schedules`
+
     - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
     - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
 - `shield show schedule`
