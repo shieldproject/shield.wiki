@@ -108,9 +108,10 @@ Timespec: daily 3am
 </table>
 
 - `shield show schedule <schedule_name>`
-     - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed. All output should go to STDOUT, and command should exit 0:
-    ```
-$ shield show schedule y
+     - Multiple schedules match `<schedule_name>`:
+<table>
+<tr><th><b>Summary</b></th><td>Prints list of matching schedules, prompts user for selection, shows schedule details about the chosen schedule</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule y
 More than one backup schedule matched your search for 'y':
 
       Name           Summary          Frequency / Interval (UTC)
@@ -125,14 +126,39 @@ More than one backup schedule matched your search for 'y':
 Name:     hourly
 Summary:  Runs every hour
 Timespec: hourly at :22
-    ```
-     - Upon failure to connect to shield when getting schedule details, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero.
-     - If no schedules matched the request, command should exit 0 and print to STDOUT something similar to:
-    ```
-$ shield show schedule hourly
-No schedules found matching 'hourly'.
-    ```
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
 
+     - Only one schedule matches `<schedule_name>`:
+<table>
+<tr><th><b>Summary</b></th><td>Prints schedule details for the requested schedule</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
+$ shield show schedule daily
+Name:     Daily Backups
+Summary:
+Timespec: daily 3am
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
+    - Failure to connect to shield:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
+<tr><th><b>Return Code</b></th><td>2</td></tr>
+</table>
+    - No schedules match `schedule_name`:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>No schedules matching `nonexistent-schedul` have been defined
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
 #### Policies
 
 #### Targets
