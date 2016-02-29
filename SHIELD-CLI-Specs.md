@@ -26,7 +26,7 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 ## Sub-commands
 
 #### Schedules
-- `shield list schedules` and `shield schedules`
+1. `shield list schedules` and `shield schedules`
   - Happy Path:
 <table>
 <tr><th><b>Summary</b></th><td>Prints a list of defined schedules</td></tr>
@@ -54,7 +54,7 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-- `shield show schedule`
+2. `shield show schedule`
   - Multiple schedules defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints list of schedules, prompts user to pick one, then prints related schedule details</td></tr>
@@ -105,7 +105,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-- `shield show schedule <schedule_name>`
+3. `shield show schedule <schedule_name>`
   - Multiple schedules match `<schedule_name>`:
 <table>
 <tr><th><b>Summary</b></th><td>Prints list of matching schedules, prompts user for selection, shows schedule details about the chosen schedule</td></tr>
