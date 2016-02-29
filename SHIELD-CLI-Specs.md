@@ -74,7 +74,7 @@ More than one backup schedule matched your search for '':
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
