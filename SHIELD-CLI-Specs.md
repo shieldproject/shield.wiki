@@ -38,11 +38,23 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
+    - Failure to connect to shield:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
+<tr><th><b>Return Code</b></th><td>2</td></tr>
+</table>
+    - No schedules defined in shielddb:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
 
-- `shield list schedules` and `shield schedules`
-
-    - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
-    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
 - `shield show schedule`
     - When multiple schedules are defined, should print out a list of currently defined schedules, for users to choose from. Users then select a schedule, and its details are retrieved and shown. Should exit 0, and print to STDOUT something similar to this:
     ```
