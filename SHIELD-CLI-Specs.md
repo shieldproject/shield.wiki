@@ -34,7 +34,7 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
@@ -42,7 +42,7 @@ Daily Backups  my daily backups daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
@@ -50,7 +50,7 @@ Daily Backups  my daily backups daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
@@ -87,7 +87,7 @@ $ shield show schedule
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
