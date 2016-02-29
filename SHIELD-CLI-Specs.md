@@ -30,11 +30,11 @@ This page is intended to be used as an initial guide for developing CLI-based SH
   - Happy Path:
 <table>
 <tr><th>Summary</th><td>Prints a list of defined schedules</td></tr>
-<tr><th>Example stdout</th><td>```
+<tr><th>Example stdout</th><td><pre>
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
-    ```</td></tr>
+</pre</td></tr>
 <tr><th>Example stderr</th><td></td></tr>
 <tr><th>Return Code</th><td>0</td></tr>
 </table>
