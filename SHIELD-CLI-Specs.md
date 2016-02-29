@@ -29,14 +29,14 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 - `shield list schedules` and `shield schedules`
   - Happy Path:
 <table>
-<tr><th>Summary</th><td>Prints a list of defined schedules</td></tr>
-<tr><th>Example stdout</th><td><pre>
+<tr><th><b>Summary</b></th><td>Prints a list of defined schedules</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
 </pre</td></tr>
-<tr><th>Example stderr</th><td></td></tr>
-<tr><th>Return Code</th><td>0</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
 
 - `shield list schedules` and `shield schedules`
