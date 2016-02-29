@@ -28,14 +28,14 @@ This page is intended to be used as an initial guide for developing CLI-based SH
 #### Schedules
 - `shield list schedules` and `shield schedules`
   - Happy Path:
-    | Summary |  Prints a list of defined schedules |
-    | Example stdout | ```
+    | Summary | --- | Prints a list of defined schedules |
+    | Example stdout | --- | ```
 Name           Summary          Frequency / Interval (UTC)
 ====           =======          ==========================
 Daily Backups  my daily backups daily 3am
     ``` |
-    | Example stderr | |
-    | Return Code| 0 | 
+    | Example stderr | --- | |
+    | Return Code| --- | 0 | 
 - `shield list schedules` and `shield schedules`
 
     - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
