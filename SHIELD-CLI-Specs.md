@@ -90,8 +90,22 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-    - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
-    - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
+    - Failure to connect to shield:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
+<tr><th><b>Return Code</b></th><td>2</td></tr>
+</table>
+    - No schedules defined in shielddb:
+<table>
+<tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
 - `shield show schedule <schedule_name>`
      - When multiple schedules match `<schedule_name>`, a list should be presented for the user to choose which schedule to show. Once a schedule is picked, the schedule details are printed. All output should go to STDOUT, and command should exit 0:
     ```
