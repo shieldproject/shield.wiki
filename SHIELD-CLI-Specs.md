@@ -54,7 +54,6 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-
 - `shield show schedule`
   - Multiple schedules defined in shielddb:
 <table>
@@ -78,7 +77,6 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-
   - One schedule defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints schedule details for the only schedule</td></tr>
