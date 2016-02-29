@@ -38,7 +38,7 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-    - Failure to connect to shield:
+  - Failure to connect to shield:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
@@ -46,7 +46,7 @@ Daily Backups  my daily backups daily 3am
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
-    - No schedules defined in shielddb:
+  - No schedules defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
@@ -56,7 +56,7 @@ Daily Backups  my daily backups daily 3am
 </table>
 
 - `shield show schedule`
-    - Multiple schedules defined in shielddb:
+  - Multiple schedules defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints list of schedules, prompts user to pick one, then prints related schedule details</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
@@ -78,7 +78,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-    - One schedule defined in shielddb:
+  - One schedule defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints schedule details for the only schedule</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
@@ -90,7 +90,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-    - Failure to connect to shield:
+  - Failure to connect to shield:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
@@ -98,7 +98,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
-    - No schedules defined in shielddb:
+  - No schedules defined in shielddb:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
@@ -106,9 +106,8 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-
 - `shield show schedule <schedule_name>`
-     - Multiple schedules match `<schedule_name>`:
+  - Multiple schedules match `<schedule_name>`:
 <table>
 <tr><th><b>Summary</b></th><td>Prints list of matching schedules, prompts user for selection, shows schedule details about the chosen schedule</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule y
@@ -130,8 +129,7 @@ Timespec: hourly at :22
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-
-     - Only one schedule matches `<schedule_name>`:
+  - Only one schedule matches `<schedule_name>`:
 <table>
 <tr><th><b>Summary</b></th><td>Prints schedule details for the requested schedule</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
@@ -143,7 +141,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-    - Failure to connect to shield:
+  - Failure to connect to shield:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
@@ -151,7 +149,7 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
-    - No schedules match `schedule_name`:
+  - No schedules match `schedule_name`:
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules matching `nonexistent-schedul` have been defined
