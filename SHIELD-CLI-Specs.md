@@ -78,14 +78,18 @@ Timespec: daily 3am
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
-
-    - When one schedule is defined, should print out the details of the only defined schedule to STDOUT and exit 0. Output should be similar to this:
-    ```
+    - One schedule defined in shielddb:
+<table>
+<tr><th><b>Summary</b></th><td>Prints schedule details for the only schedule</td></tr>
+<tr><th><b>Example stdout</b></th><td><pre>$ shield show schedule
 $ shield show schedule
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-    ```
+</pre</td></tr>
+<tr><th><b>Example stderr</b></th><td></td></tr>
+<tr><th><b>Return Code</b></th><td>0</td></tr>
+</table>
     - Upon failure to connect to shield, an error should be printed to STDERR indicating the reason that the CLI could not connect. Should exit non-zero
     - If no schedules are defined, the output should be a message similar to "No schedules have been defined", rather than the table of schedule information. Should exit 0.
 - `shield show schedule <schedule_name>`
