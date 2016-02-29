@@ -66,9 +66,7 @@ More than one backup schedule matched your search for '':
    1) Daily Backups                   daily 3am
    2) hourly         Runs every hour  hourly at :22
 
-
   Which backup schedule do you want? [1-2] 1
-
 
 Name:     Daily Backups
 Summary:
