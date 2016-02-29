@@ -94,7 +94,7 @@ Timespec: daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
@@ -102,7 +102,7 @@ Timespec: daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules have been defined
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
@@ -125,7 +125,7 @@ More than one backup schedule matched your search for 'y':
 Name:     hourly
 Summary:  Runs every hour
 Timespec: hourly at :22
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
@@ -137,7 +137,7 @@ $ shield show schedule daily
 Name:     Daily Backups
 Summary:
 Timespec: daily 3am
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
@@ -145,7 +145,7 @@ Timespec: daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td><pre>Could not connect to http//my.shield.ip:8080/ - Connection timed out</pre></td></tr>
 <tr><th><b>Return Code</b></th><td>2</td></tr>
 </table>
@@ -153,10 +153,11 @@ Timespec: daily 3am
 <table>
 <tr><th><b>Summary</b></th><td>Prints an error message</td></tr>
 <tr><th><b>Example stdout</b></th><td><pre>No schedules matching `nonexistent-schedul` have been defined
-</pre</td></tr>
+</pre></td></tr>
 <tr><th><b>Example stderr</b></th><td></td></tr>
 <tr><th><b>Return Code</b></th><td>0</td></tr>
 </table>
+
 #### Policies
 
 #### Targets
